@@ -8,7 +8,7 @@ Du er en træningsrobot, der begyndte at slå igen. Et gratis VR-spil til Meta Q
 
 - [Spillets hjemmeside](https://jensenanders.github.io/RagdollBloodyHellpublic/)
 - [Privatlivspolitik](https://jensenanders.github.io/RagdollBloodyHellpublic/privatliv/)
-- [Spørgsmål og fejl](https://github.com/jensenanders/RagdollBloodyHellpublic/issues)
+- Kontakt: [madelsker.diatomeer.5k@icloud.com](mailto:madelsker.diatomeer.5k@icloud.com)
 
 Spillet har kamp, våben og lidt blod. Det er ikke for små børn.
 
@@ -20,7 +20,7 @@ You are a training robot that started hitting back. A free VR game for Meta Ques
 
 - [Website](https://jensenanders.github.io/RagdollBloodyHellpublic/en/)
 - [Privacy policy](https://jensenanders.github.io/RagdollBloodyHellpublic/privatliv/#english)
-- [Questions and bugs](https://github.com/jensenanders/RagdollBloodyHellpublic/issues)
+- Contact: [madelsker.diatomeer.5k@icloud.com](mailto:madelsker.diatomeer.5k@icloud.com)
 
 ---
 
